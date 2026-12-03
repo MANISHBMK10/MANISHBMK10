@@ -1,88 +1,129 @@
-# Hi there, I’m Manish Kumar Badamoni 👋
 
-## About Me
+# Hi there, I'm Manish Kumar Badamoni 👋
 
-Embedded Systems Engineer with experience in modem hardware validation, AXI-based memory subsystems, FPGA bring-up and C/C++
-development. Skilled in debugging memory-mapped interfaces, SPI/I2C/UART protocols and hardware integration issues with Linux-based
-simulation tools. Familiar with RTOS scheduling, interrupts and inter-task synchronization concepts
+### Embedded Systems | FPGA | Hardware Validation | RTL Development
 
----
+I'm an Electrical and Computer Engineering graduate with hands-on experience in embedded hardware validation, FPGA development, memory subsystems, digital interfaces, and C/C++ programming.
 
-## 🧠 Skills & Expertise
+I'm passionate about hardware-software integration, computer architecture, low-level programming, and developing reliable and efficient digital systems.
+
+## 🚀 Areas of Interest
+
+- Embedded Systems and Firmware Development
+- FPGA Design and Hardware Bring-up
+- Hardware-Software Integration
+- Computer Architecture and Memory Systems
+- RTL Design and Functional Verification
+- Communication Protocols
+- Real-Time Operating Systems (RTOS)
+- Hardware Debugging and Test Automation
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
-- SystemVerilog, Verilog, VHDL  
-- C, C++, Python, Perl  
-- Linux
 
-### Verification Frameworks & Methodologies
-- UVM
-- Assertion-Based Verification (SVA)
-- Constrained-Random Testing
-- Coverage-Driven Verification
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### EDA Tools
-- Cadence Xcelium, JasperGold, SimVision  
-- Synopsys VCS  
-- Mentor Questa  
-- Xilinx Vivado  
-- MATLAB
+### Hardware Description Languages
 
-### Architecture & System Concepts
-- x86, ARM, RISC-V Architecture  
-- Cache Hierarchy, OOO Pipeline  
-- Cache Coherence (MSI, MESI, MOESI)  
-- Branch Prediction, OOPs
+- Verilog
+- SystemVerilog
+- VHDL
+- Universal Verification Methodology (UVM)
+- SystemVerilog Assertions (SVA)
 
-### Protocols & Interconnects
-- PCIe
-- SPI, I2C, UART  
-- AMBA (AXI, APB, AHB)  
-- Wishbone
+### Communication Interfaces
 
----
+| Serial Interfaces | Bus Interfaces |
+|---|---|
+| SPI | AXI |
+| I2C | AHB |
+| UART | APB |
+| | Wishbone |
 
-## 💼 Professional Experience
+### Embedded Systems & Architecture
 
-### Embedded Systems Engineer  
-**SUNY RF**  
-*September 2024 – Present*  
+- Memory-Mapped I/O
+- DMA and Memory Subsystems
+- Clock Domain Crossing (CDC)
+- Asynchronous FIFOs
+- ARM and RISC-V Architecture Concepts
+- Hardware-Software Interfaces
+- RTOS Concepts: Scheduling, Interrupts, Queues, Mutexes and Semaphores
 
+### Development & Debugging Tools
 
----
+- Xilinx Vivado and IP Integrator
+- Siemens QuestaSim / ModelSim
+- Cadence Xcelium
+- Oscilloscopes and Logic Analyzers
+- Waveform Analysis and Timing Reports
+- Linux and Shell Scripting
+- Python-Based Regression Automation
 
-## Projects
+## 📂 Featured Projects
 
-### Systolic Array Accelerator (TPU-Inspired Architecture)
-- Designed a **pipelined systolic array** using 16 MAC units for 4×4, 8-bit matrix multiplication.
-- Verified functional correctness and timing using **Cadence Xcelium**.
+### Serial Communication Interfaces — SPI, I2C & UART
 
-### Cache and Memory Hierarchy Simulator
-- Built a configurable **C++ simulator** for a two-level (L1/L2) cache hierarchy.
-- Evaluated performance using **100,000+ memory access traces** across varying cache configurations.
+- Designed and validated RTL-based serial communication interfaces.
+- Verified data transfers, framing, timing and protocol corner cases.
+- Developed reusable simulation checks for interface validation.
 
-### Verification of Communication Protocols
-- Designed and verified **SPI, I2C, and UART** protocols using **SystemVerilog and UVM**.
-- Built structured testbenches and documented verification flows.
+### Memory-Mapped Peripheral Interfaces — AXI, AHB & APB
 
----
+- Implemented and verified memory-mapped bus interfaces.
+- Validated read/write transactions, burst transfers, handshaking and wait states.
+- Developed SystemVerilog and UVM-based verification environments.
+
+### Asynchronous FIFO & Clock Domain Crossing
+
+- Implemented asynchronous FIFO logic using SystemVerilog.
+- Worked on reliable data transfer between independent clock domains.
+- Integrated reusable FPGA blocks using Vivado.
+
+### Arithmetic and Logic Processor — FPGA
+
+- Designed arithmetic, logical and bitwise operations using VHDL.
+- Packaged reusable hardware logic using Vivado IP Integrator.
+- Performed synthesis and FPGA-based functional validation.
+
+### Cache and Memory Hierarchy Simulator — C++
+
+- Developed a configurable L1/L2 cache simulator.
+- Implemented set associativity, LRU replacement and write-back policies.
+- Analyzed over 100,000 memory accesses to evaluate memory performance.
+
+### SystemVerilog & UVM Verification
+
+- Functional Coverage and Cross Coverage
+- SystemVerilog Assertions
+- UVM Register Abstraction Layer (RAL)
+- Directed and Constrained-Random Testing
+- Regression Automation and Failure Analysis
 
 ## 🎓 Education
 
-**Master of Science in Electrical and Computer Engineering**  
-*University at Albany, State University of New York*  
-**GPA:** 3.6 / 4.0  
-Relevant Coursework: ASIC Design, Reconfigurable Computing, Advanced Verification with UVM, Deep Learning, Quantum Physics  
+**Master of Science — Electrical and Computer Engineering**
 
-**Bachelor of Technology in Electronics and Communication Engineering**  
-*Indian Institute of Information Technology, Sri City*  
+University at Albany, State University of New York  
+2023 – 2025 | GPA: 3.6/4.0
+
+**Bachelor of Technology — Electronics and Communication Engineering**
+
+Indian Institute of Information Technology, Sri City  
+2019 – 2023
+
+## 📫 Let's Connect
+
+I'm open to opportunities and technical collaborations in embedded systems, FPGA development, hardware validation, and digital hardware engineering.
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbadamoni10@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-MANISHBMK10-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANISHBMK10)
 
 ---
 
-## 📫 Contact
-
-- **Email:** mbadamoni10@gmail.com 
-- **LinkedIn:** https://www.linkedin.com/in/mbadamoni  
-- **GitHub:** https://github.com/MANISHBMK10  
-
-Feel free to reach out if you’d like to collaborate or discuss **design verification, IP verification, computer architecture, or ASIC development**.
+*Passionate about building reliable hardware and bridging the gap between hardware and software.*
