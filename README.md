@@ -1,7 +1,7 @@
 
 # Hi there, I'm Manish Kumar Badamoni 👋
 
-### Embedded Systems | FPGA | Hardware Validation | RTL Development
+### Embedded Systems | FPGA | Hardware Validation | RTL Development | Design Verification
 
 I'm an Electrical and Computer Engineering graduate with hands-on experience in embedded hardware validation, FPGA development, memory subsystems, digital interfaces, and C/C++ programming.
 
